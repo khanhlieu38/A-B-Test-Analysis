@@ -1,0 +1,2 @@
+metric,mean_entire_home,mean_private_room,mean_difference,relative_lift_pct,welch_t_stat,welch_t_pvalue,mannwhitney_u_stat,mannwhitney_pvalue,cohens_d,ci_low,ci_high
+reviews_per_month,1.733,0.669,1.064,159.1,24.441,1.1310131217358526e-112,8749838.5,1.3999332143878611e-180,0.673,0.978,1.149

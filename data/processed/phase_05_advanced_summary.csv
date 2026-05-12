@@ -1,0 +1,2 @@
+phase_04_mean_difference,ols_treatment_coef,ols_treatment_pvalue,cuped_mean_difference,cuped_ttest_pvalue,cuped_variance_reduction_pct,bootstrap_ci_low,bootstrap_ci_high,posterior_prob_entire_gt_private,subgroup_tests_run,subgroup_tests_significant_after_bh
+1.064,0.9322528931399502,3.961585098247135e-93,0.6271306852653871,1.8284258369066966e-76,37.65575116905222,0.9767019361990351,1.147510728895734,1.0,8,8
